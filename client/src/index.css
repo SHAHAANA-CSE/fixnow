@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply font-body text-ink bg-white antialiased; }
+  h1, h2, h3, h4 { @apply font-display tracking-tight; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md border-[1.5px] border-ink bg-ink text-white font-semibold text-sm transition hover:-translate-y-px disabled:opacity-50 disabled:cursor-not-allowed disabled:translate-y-0; }
+  .btn-volt { @apply bg-volt border-volt text-[#5C3D00]; }
+  .btn-steel { @apply bg-steel border-steel text-white; }
+  .btn-outline { @apply bg-transparent text-ink; }
+  .btn-good { @apply bg-good border-good text-white; }
+  .btn-danger { @apply bg-bad border-bad text-white; }
+  .btn-sm { @apply px-3 py-1.5 text-xs; }
+  .input { @apply w-full rounded-md border-[1.5px] border-line bg-white px-3 py-2.5 text-sm focus:border-steel focus:outline-none; }
+  .label { @apply block text-xs font-semibold mb-1.5; }
+  .card { @apply rounded-xl border border-line bg-white p-4; }
+  .pill { @apply inline-block rounded-full px-2.5 py-1 text-xs font-bold whitespace-nowrap; }
+  .container-x { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+}
+
+.leaflet-container { font-family: inherit; z-index: 0; }
